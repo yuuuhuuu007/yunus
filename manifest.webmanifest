@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "YUNUS — Tank Arena",
+  "short_name": "YUNUS",
+  "description": "Аркадные танковые сражения. 20 танков, 3 карты и бесконечные волны противников.",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#090f15",
+  "theme_color": "#090f15",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
