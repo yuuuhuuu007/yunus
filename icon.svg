@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512" height="512"
+     viewBox="0 0 512 512">
+
+<defs>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#273b48"/>
+    <stop offset="50%" stop-color="#101c26"/>
+    <stop offset="100%" stop-color="#070e15"/>
+  </linearGradient>
+
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#fff0ac"/>
+    <stop offset="45%" stop-color="#efbd58"/>
+    <stop offset="100%" stop-color="#b77723"/>
+  </linearGradient>
+
+  <linearGradient id="armor" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#c0cf86"/>
+    <stop offset="50%" stop-color="#7a9956"/>
+    <stop offset="100%" stop-color="#405b36"/>
+  </linearGradient>
+
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#52616a"/>
+    <stop offset="100%" stop-color="#17252b"/>
+  </linearGradient>
+
+  <radialGradient id="glow">
+    <stop offset="0%" stop-color="#9fb777" stop-opacity=".32"/>
+    <stop offset="100%" stop-color="#9fb777" stop-opacity="0"/>
+  </radialGradient>
+
+  <pattern id="grid" width="32" height="32"
+           patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32"
+          stroke="#bcd2d8"
+          stroke-opacity=".06"
+          fill="none"/>
+  </pattern>
+
+  <filter id="shadow" x="-30%" y="-30%"
+          width="160%" height="160%">
+    <feDropShadow dx="0" dy="9" stdDeviation="9"
+                  flood-color="#000000"
+                  flood-opacity=".65"/>
+  </filter>
+
+  <g id="wheel">
+    <circle r="25" fill="#101a1c"
+            stroke="#79888a" stroke-width="3"/>
+    <circle r="18" fill="url(#metal)"/>
+    <circle r="10" fill="#71826e"/>
+    <circle r="5" fill="#303e37"/>
+    <path d="M-15 0H15M0-15V15"
+          stroke="#b4c3ab"
+          stroke-width="2"
+          opacity=".45"/>
+  </g>
+</defs>
+
+<!-- Основной фон -->
+<rect width="512" height="512"
+      rx="100" fill="url(#background)"/>
+
+<rect width="512" height="512"
+      rx="100" fill="url(#grid)"/>
+
+<circle cx="256" cy="265" r="245"
+        fill="url(#glow)"/>
+
+<!-- Золотое обрамление -->
+<rect x="17" y="17" width="478" height="478"
+      rx="88" fill="none"
+      stroke="url(#gold)" stroke-width="7"/>
+
+<rect x="29" y="29" width="454" height="454"
+      rx="78" fill="none"
+      stroke="#e7bc6a"
+      stroke-width="2" opacity=".35"/>
+
+<!-- Декоративный прицел -->
+<g fill="none" stroke="#9faf83" opacity=".2">
+  <circle cx="256" cy="278" r="144" stroke-width="3"/>
+  <circle cx="256" cy="278" r="128"
+          stroke-width="2" stroke-dasharray="8 9"/>
+  <path d="M77 278H150M362 278H435
+           M256 120V174M256 385V430"
+        stroke-width="3"/>
+</g>
+
+<!-- Название игры -->
+<text x="256" y="129"
+      text-anchor="middle"
+      font-family="Arial,Helvetica,sans-serif"
+      font-size="91"
+      font-weight="900"
+      font-style="italic"
+      letter-spacing="2"
+      fill="#6f441b">YUNUS</text>
+
+<text x="256" y="123"
+      text-anchor="middle"
+      font-family="Arial,Helvetica,sans-serif"
+      font-size="91"
+      font-weight="900"
+      font-style="italic"
+      letter-spacing="2"
+      fill="url(#gold)">YUNUS</text>
+
+<!-- Декоративные полосы -->
+<path d="M95 150H215L225 157H105Z"
+      fill="#cfa351"/>
+<path d="M417 150H297L287 157H407Z"
+      fill="#cfa351"/>
+
+<!-- Звезда -->
+<path d="M256 138L261 149L273 150
+         L264 158L266 170L256 164
+         L246 170L248 158L239 150
+         L251 149Z"
+      fill="#f6cf78"/>
+
+<!-- Тень танка -->
+<ellipse cx="252" cy="378"
+         rx="174" ry="29"
+         fill="#000000" opacity=".45"/>
+
+<!-- Танк -->
+<g filter="url(#shadow)">
+
+  <!-- Гусеницы -->
+  <path d="M102 311H382
+           Q417 311 404 341
+           L382 371Q373 387 348 387
+           H140Q115 387 104 370
+           L84 340Q69 311 102 311Z"
+        fill="#152125"
+        stroke="#677678"
+        stroke-width="6"/>
+
+  <!-- Колёса -->
+  <use href="#wheel" x="132" y="351"/>
+  <use href="#wheel" x="187" y="351"/>
+  <use href="#wheel" x="242" y="351"/>
+  <use href="#wheel" x="297" y="351"/>
+  <use href="#wheel" x="352" y="351"/>
+
+  <!-- Нижняя броня -->
+  <path d="M91 293L137 271H346
+           L401 292L413 317
+           H86Z"
+        fill="#3b5334"
+        stroke="#253a25"
+        stroke-width="4"/>
+
+  <!-- Основной корпус -->
+  <path d="M82 302L123 265
+           H338L405 289
+           L415 308H78Z"
+        fill="url(#armor)"/>
+
+  <!-- Передняя броня -->
+  <path d="M338 265L405 289
+           L415 308H365Z"
+        fill="#a3b76f"/>
+
+  <!-- Броневые секции -->
+  <g fill="#6c8951"
+     stroke="#405b36"
+     stroke-width="3">
+    <rect x="98" y="293" width="47" height="29" rx="3"/>
+    <rect x="148" y="293" width="47" height="29" rx="3"/>
+    <rect x="198" y="293" width="47" height="29" rx="3"/>
+    <rect x="248" y="293" width="47" height="29" rx="3"/>
+    <rect x="298" y="293" width="47" height="29" rx="3"/>
+    <rect x="348" y="293" width="47" height="29" rx="3"/>
+  </g>
+
+  <!-- Заклёпки -->
+  <g fill="#b4c68d">
+    <circle cx="106" cy="300" r="2.5"/>
+    <circle cx="156" cy="300" r="2.5"/>
+    <circle cx="206" cy="300" r="2.5"/>
+    <circle cx="256" cy="300" r="2.5"/>
+    <circle cx="306" cy="300" r="2.5"/>
+    <circle cx="356" cy="300" r="2.5"/>
+  </g>
+
+  <!-- Ствол -->
+  <g transform="rotate(-10 310 239)">
+    <rect x="297" y="226"
+          width="139" height="23"
+          rx="4" fill="#3d5133"/>
+    <rect x="297" y="226"
+          width="139" height="9"
+          rx="4" fill="#a4b77c"/>
+    <rect x="417" y="221"
+          width="32" height="33"
+          rx="4" fill="#647f4a"/>
+    <rect x="440" y="224"
+          width="10" height="27"
+          fill="#223027"/>
+    <rect x="344" y="222"
+          width="22" height="31"
+          rx="3" fill="#536b3f"/>
+  </g>
+
+  <!-- Башня -->
+  <path d="M143 260L162 222
+           L197 202H278
+           L323 220L341 255
+           L320 276H149Z"
+        fill="url(#armor)"
+        stroke="#344b30"
+        stroke-width="4"/>
+
+  <!-- Блики башни -->
+  <path d="M163 223L197 202
+           H278L323 220
+           L295 229H183Z"
+        fill="#b7c887"/>
+
+  <path d="M151 250L183 229
+           H295L320 271H151Z"
+        fill="#789452"/>
+
+  <!-- Камуфляж -->
+  <path d="M183 230L205 234
+           L222 251L210 269
+           H178L167 251Z"
+        fill="#4d693d"/>
+
+  <path d="M272 230H295
+           L312 258L292 270
+           L265 263L258 246Z"
+        fill="#506d40"/>
+
+  <!-- Люк -->
+  <rect x="193" y="190"
+        width="67" height="17"
+        rx="6" fill="#6b844b"/>
+
+  <rect x="201" y="185"
+        width="46" height="10"
+        rx="3" fill="#a6ba7d"/>
+
+  <!-- Прицел -->
+  <rect x="273" y="205"
+        width="25" height="15"
+        rx="3" fill="#26383e"/>
+
+  <rect x="277" y="208"
+        width="17" height="6"
+        rx="2" fill="#a3e5e3"/>
+
+  <!-- Антенна -->
+  <path d="M181 216L162 170"
+        stroke="#879b83"
+        stroke-width="4"
+        stroke-linecap="round"/>
+
+  <circle cx="162" cy="170"
+          r="4" fill="#d9c68d"/>
+
+  <!-- Эмблема -->
+  <text x="240" y="260"
+        font-family="Arial,sans-serif"
+        font-weight="900"
+        font-size="34"
+        text-anchor="middle"
+        fill="#f5d98d">Y</text>
+
+  <!-- Фары -->
+  <rect x="387" y="284"
+        width="16" height="9"
+        rx="3" fill="#ffe7a2"/>
+</g>
+
+<!-- Нижняя надпись -->
+<text x="256" y="445"
+      font-family="Arial,Helvetica,sans-serif"
+      font-size="27"
+      font-weight="700"
+      letter-spacing="6"
+      text-anchor="middle"
+      fill="#e9cb88">TANK ARENA</text>
+
+<!-- Нижний декор -->
+<path d="M145 462H367"
+      stroke="#b58b43"
+      stroke-width="3"
+      opacity=".7"/>
+
+</svg>
